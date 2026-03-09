@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cyber Security Analyst - Portfolio</title>
+    <link rel="stylesheet" href="styles.min.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-grid">
+        <div class="brand">
+          <h1>Cyber Security Analyst</h1>
+          <p class="subtitle">
+            Protecting systems · Threat analysis · Secure design
+          </p>
+        </div>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="hero" class="hero" id="dropZone">
+        <div class="profile-card">
+          <div class="profile-main">
+            <div class="avatar-wrapper">
+              <img
+                id="mainProfile"
+                alt="Profile picture"
+                class="avatar"
+                src=""
+              />
+            </div>
+            <div class="profile-info">
+              <h2 id="name">Your Name</h2>
+              <p id="role" class="role">Cyber Security Analyst</p>
+            </div>
+          </div>
+
+          <div id="editForm" class="edit-form hidden">
+            <div class="form-group">
+              <label for="nameInput">Name:</label>
+              <input id="nameInput" type="text" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label for="roleInput">Role:</label>
+              <input id="roleInput" type="text" placeholder="Your role" />
+            </div>
+            <div class="form-group">
+              <label for="emailInput">Email:</label>
+              <input
+                id="emailInput"
+                type="email"
+                placeholder="davidalonge02@gmail.com"
+              />
+            </div>
+            <div class="form-group">
+              <label for="linkedinInput">LinkedIn:</label>
+              <input
+                id="linkedinInput"
+                type="url"
+                placeholder="https://linkedin.com/in/yourprofile"
+              />
+            </div>
+            <div class="form-actions">
+              <button id="saveBtn" class="btn">Save</button>
+              <button id="cancelBtn" class="btn secondary">Cancel</button>
+            </div>
+          </div>
+          <div class="profile-controls">
+            <button id="editBtn" class="btn">Edit Profile</button>
+            <label class="file-label"
+              >Upload profile images (gallery)
+              <input id="imageInput" type="file" accept="image/*" multiple />
+            </label>
+            <p class="hint">
+              Upload images from your device or drag & drop them here. Click a
+              thumbnail to set it as your profile picture.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-section">
+          <h3>Image Gallery</h3>
+          <div id="gallery" class="gallery"></div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          I am a cyber security analyst specializing in vulnerability
+          assessment, incident response, and secure architecture. I enjoy threat
+          hunting, automation, and building resilient systems.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>Network & host-based security</li>
+          <li>Penetration testing & red teaming</li>
+          <li>SIEM & incident response</li>
+          <li>Scripting (Python, Bash, PowerShell)</li>
+          <li>Cloud security (AWS, Azure)</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Selected Projects</h2>
+        <div class="projects-grid">
+          <article class="project">
+            <h3>Internal Phishing Simulation</h3>
+            <p>
+              Designed and ran a controlled phishing campaign to measure
+              awareness and improve user training.
+            </p>
+          </article>
+          <article class="project">
+            <h3>SIEM Rule Tuning</h3>
+            <p>
+              Implemented correlation rules and reduced false positives by 65%
+              while retaining high-fidelity detections.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          Email:
+          <a id="emailLink" href="mailto:davidalonge02@gmail.com"
+            >davidalonge02@gmail.com</a
+          >
+        </p>
+        <p>
+          LinkedIn:
+          <a id="linkedinLink" href="#" target="_blank"
+            >(Add your profile link)</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        © <span id="year" class="brand-name">AYO TECHS</span> — Cyber Security Analyst Portfolio
+      </div>
+    </footer>
+
+    <script src="script.min.js"></script>
+  </body>
+</html>
